@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "Primera versió de The Libertas Post"
+git branch -M main
+git remote add origin https://github.com/pauabe/The-Libertas-Post.git
+git push -u origin main
